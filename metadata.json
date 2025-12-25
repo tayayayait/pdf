@@ -1,0 +1,5 @@
+{
+  "name": "DocuMind - 지능형 문서 분류기",
+  "description": "ChatGPT API를 활용하여 PDF 문서를 자동으로 분류하고 정형 데이터를 추출하는 React 애플리케이션입니다.",
+  "requestFramePermissions": []
+}
